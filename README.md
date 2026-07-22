@@ -1,18 +1,16 @@
-# Startup Success Prediction using Machine Learning
-
-## 📌 Project Overview
+Startup Success Prediction using Machine Learning
+project Overview
 
 This project uses Machine Learning techniques to analyze startup data and predict whether a startup is likely to succeed or exit. The notebook performs data preprocessing, feature engineering, model training, evaluation, and clustering analysis.
 
-## 📂 Project Structure
+Project Structure
 
-```
 ├── ml_intern.ipynb              # Main Jupyter Notebook
 ├── startup_valuation_dataset.xlsx   # Dataset (required)
 └── README.md                    # Project documentation
-```
 
-## 🎯 Objectives
+
+ Objectives
 
 - Load and preprocess startup valuation data.
 - Clean missing and unwanted data.
@@ -22,7 +20,7 @@ This project uses Machine Learning techniques to analyze startup data and predic
 - Perform clustering using K-Means.
 - Analyze startup characteristics.
 
-## 🛠 Technologies Used
+Technologies Used
 
 - Python
 - Jupyter Notebook
@@ -30,15 +28,15 @@ This project uses Machine Learning techniques to analyze startup data and predic
 - NumPy
 - Scikit-learn
 
-## 📚 Machine Learning Algorithms
+Machine Learning Algorithms
 
-### Classification
+ Classification
 - Random Forest Classifier
 
-### Clustering
+Clustering
 - K-Means Clustering
 
-## ⚙ Data Preprocessing
+⚙ Data Preprocessing
 
 The notebook performs the following preprocessing steps:
 
@@ -48,7 +46,7 @@ The notebook performs the following preprocessing steps:
 - Feature selection
 - Standardization (where required)
 
-## 📈 Model Evaluation
+ Model Evaluation
 
 The classification model is evaluated using:
 
@@ -61,43 +59,39 @@ For regression (if used):
 - Mean Squared Error (MSE)
 - R² Score
 
-## 🚀 How to Run
+ How to Run
 
 1. Clone this repository.
 
-```bash
+
 git clone https://github.com/your-username/startup-success-prediction.git
 ```
 
 2. Install required libraries.
 
-```bash
+
 pip install pandas numpy scikit-learn openpyxl jupyter
-```
+
 
 3. Place the dataset file:
 
-```
 startup_valuation_dataset.xlsx
-```
 
 in the project directory.
 
 4. Open the notebook.
 
-```bash
 jupyter notebook
-```
 
 5. Run all cells sequentially.
 
-## 📊 Dataset
+ Dataset
 
 The project expects an Excel dataset named:
 
-```
+
 startup_valuation_dataset.xlsx
-```
+
 
 The dataset should contain startup-related information such as:
 
@@ -106,8 +100,7 @@ The dataset should contain startup-related information such as:
 - Startup details
 - Financial information
 - Exit status (Target)
-
-## 📌 Features
+ Features
 
 - Data Cleaning
 - Feature Encoding
@@ -116,7 +109,7 @@ The dataset should contain startup-related information such as:
 - Startup Clustering
 - Easy-to-understand workflow
 
-## 📷 Output
+Output
 
 The notebook generates:
 
@@ -126,7 +119,7 @@ The notebook generates:
 - Cluster assignments
 - Prediction results
 
-## 🔮 Future Improvements
+ Future Improvements
 
 - Hyperparameter tuning
 - Cross-validation
@@ -134,12 +127,12 @@ The notebook generates:
 - Web application using Flask or Streamlit
 - Deployment on cloud platforms
 
-## 👨‍💻 Author
+ Author
 
-**Ashok Kubendiran**
+M.Manikandan
 
 BE Computer Science and Engineering (AI & ML)
 
-## 📄 License
+License
 
 This project is intended for educational and academic purposes.
